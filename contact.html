@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — KOMPAST</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="landing.html" class="brand-logo-link">
+                    <img src="assets/compas-logo.svg" alt="KOMPAST logo" class="brand-logo">
+                </a>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="landing.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="login.html" class="btn-nav-login">Login</a></li>
+            </ul>
+            <button class="navbar-toggle" id="navbar-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="page-container">
+        <!-- Hero Section -->
+        <section class="page-hero">
+            <h1>Contact Us</h1>
+            <p>Have questions? We'd love to hear from you. Get in touch with our team.</p>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="page-content">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <h2>Send us a Message</h2>
+                    <form id="contact-form" class="contact-form">
+                        <fieldset>
+                            <!-- Name -->
+                            <div class="form-group">
+                                <label for="name">Full Name <span aria-label="required">*</span></label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    placeholder="Your Name"
+                                    required
+                                    aria-required="true"
+                                >
+                            </div>
+
+                            <!-- Email -->
+                            <div class="form-group">
+                                <label for="contact-email">Email Address <span aria-label="required">*</span></label>
+                                <input 
+                                    type="email" 
+                                    id="contact-email" 
+                                    name="email" 
+                                    placeholder="your@email.com"
+                                    required
+                                    aria-required="true"
+                                >
+                            </div>
+
+                            <!-- Subject -->
+                            <div class="form-group">
+                                <label for="subject">Subject <span aria-label="required">*</span></label>
+                                <select id="subject" name="subject" required aria-required="true">
+                                    <option value="">Select a subject</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="feature">Feature Request</option>
+                                    <option value="partnership">Partnership</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="form-group">
+                                <label for="message">Message <span aria-label="required">*</span></label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    placeholder="Tell us what's on your mind..."
+                                    rows="6"
+                                    required
+                                    aria-required="true"
+                                ></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        </fieldset>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-section">
+                    <h2>Get in Touch</h2>
+                    
+                    <div class="contact-info-item">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:support@kompast.com">support@kompast.com</a></p>
+                        <small>We'll respond within 24 hours</small>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h3>💬 Live Chat</h3>
+                        <p>Available Monday to Friday, 9 AM - 6 PM EST</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h3>📱 Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#" aria-label="Twitter">𝕏</a>
+                            <a href="#" aria-label="Facebook">f</a>
+                            <a href="#" aria-label="LinkedIn">in</a>
+                            <a href="#" aria-label="Instagram">📷</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h3>🕐 Business Hours</h3>
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM EST</p>
+                        <p>Saturday - Sunday: Closed</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>How do I create an account?</h3>
+                        <p>Visit our <a href="registration.html">registration page</a> and fill in your details. It takes less than a minute to get started.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Is KOMPAST free?</h3>
+                        <p>Yes! KOMPAST offers a free tier with full access to all core features. Premium plans are available for advanced functionality.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Can I import my tasks?</h3>
+                        <p>Absolutely! You can import tasks from other applications. Contact our support team for detailed instructions.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How secure is my data?</h3>
+                        <p>We use industry-standard encryption and security protocols to protect your data. Your privacy is our top priority.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>KOMPAST</h3>
+                <p>Your personal task management companion.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="landing.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 KOMPAST. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/pages.js"></script>
+</body>
+</html>

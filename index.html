@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOMPAST — Personal Task Manager</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="dashboard-nav">
+        <div class="nav-brand">
+            <a href="index.html" class="brand-logo-link">
+                <img src="assets/compas-logo.svg" alt="KOMPAST logo" class="brand-logo dashboard-logo">
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="landing.html">Home</a>
+            <a href="registration.html">Register</a>
+            <a href="login.html">Login</a>
+            <div class="profile-menu">
+                <button id="userAvatar" class="user-avatar" type="button" aria-haspopup="true" aria-expanded="false">?</button>
+                <div id="profileDropdown" class="profile-dropdown" aria-label="Profile menu">
+                    <div class="profile-info">
+                        <span id="profileName">User</span>
+                        <small id="profileEmail">user@example.com</small>
+                    </div>
+                    <button id="profileSettings" class="dropdown-item" type="button">Settings</button>
+                    <button id="profileLogout" class="dropdown-item" type="button">Logout</button>
+                </div>
+            </div>
+            <span id="userGreeting" class="user-greeting">Welcome</span>
+        </div>
+    </nav>
+
+    <header>
+        <h1>KOMPAST</h1>
+        <p>Organize, track, and complete your tasks efficiently.</p>
+    </header>
+
+    <section class="dashboard-controls" aria-label="Task dashboard controls">
+        <div class="control-group">
+            <label for="searchTasks">Search tasks</label>
+            <input type="search" id="searchTasks" placeholder="Search by title or description">
+        </div>
+        <div class="control-group">
+            <label for="filterStatus">Filter by status</label>
+            <select id="filterStatus">
+                <option value="">All statuses</option>
+                <option value="pending">Pending</option>
+                <option value="in-progress">In Progress</option>
+                <option value="done">Done</option>
+            </select>
+        </div>
+        <div class="control-group">
+            <label for="filterPriority">Filter by priority</label>
+            <select id="filterPriority">
+                <option value="">All priorities</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+        </div>
+    </section>
+
+    <main>
+        <section aria-label="Add task">
+            <h2>Add a New Task</h2>
+            <form id="task-form">
+                <fieldset>
+                    <legend>Task Details</legend>
+
+                    <label for="title">Title <span aria-label="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="title" 
+                        name="title" 
+                        placeholder="Enter task title" 
+                        required
+                    >
+
+                    <label for="description">Description</label>
+                    <textarea 
+                        id="description" 
+                        name="description" 
+                        placeholder="Enter task details (optional)"
+                        rows="4"
+                    ></textarea>
+
+                    <label for="priority">Priority</label>
+                    <select id="priority" name="priority">
+                        <option value="low">Low</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="high">High</option>
+                    </select>
+
+                    <label for="status">Status</label>
+                    <select id="status" name="status">
+                        <option value="pending" selected>Pending</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="done">Done</option>
+                    </select>
+
+                    <label for="dueDate">Due Date</label>
+                    <input 
+                        type="date" 
+                        id="dueDate" 
+                        name="dueDate"
+                    >
+                </fieldset>
+
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section aria-label="Task list">
+            <h2>Your Tasks</h2>
+            <ul id="task-list">
+                <!-- Tasks will be rendered here -->
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Your Name. KOMPAST — A transactional task management application.</p>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+</html>

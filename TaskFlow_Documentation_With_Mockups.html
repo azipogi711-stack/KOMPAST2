@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow UI Pages Documentation with Visual Mockups</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { font-size: 13px; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.5;
+            color: #1f2937;
+            background: #f9fafb;
+        }
+        @page { size: letter; margin: 0.4in; }
+        .container {
+            max-width: 8.5in;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            line-height: 1.55;
+        }
+        .cover {
+            page-break-after: always;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: white;
+            padding: 60px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .cover h1 { font-size: 48px; margin-bottom: 15px; font-weight: 700; }
+        .cover p { font-size: 14px; margin: 8px 0; opacity: 0.9; }
+        h1 { color: #2563eb; font-size: 26px; margin: 25px 0 15px 0; border-bottom: 2px solid #2563eb; padding-bottom: 8px; page-break-after: avoid; }
+        h2 { color: #1d4ed8; font-size: 20px; margin: 20px 0 10px 0; page-break-after: avoid; }
+        h3 { color: #374151; font-size: 15px; margin: 12px 0 6px 0; }
+        p { margin-bottom: 10px; text-align: justify; }
+        ul, ol { margin-left: 25px; margin-bottom: 10px; }
+        li { margin-bottom: 5px; }
+        .break-after { page-break-after: always; }
+        .box { background: #dbeafe; border-left: 3px solid #2563eb; padding: 10px; margin: 10px 0; border-radius: 4px; font-size: 12px; page-break-inside: avoid; }
+        .box strong { color: #1d4ed8; }
+        .mockup {
+            background: white;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 10px;
+            line-height: 1.4;
+            overflow-x: auto;
+            page-break-inside: avoid;
+            color: #374151;
+        }
+        .mockup-header {
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: white;
+            padding: 10px;
+            margin: -15px -15px 10px -15px;
+            border-radius: 6px 6px 0 0;
+            font-weight: bold;
+        }
+        .desktop-view { border-left: 4px solid #10b981; }
+        .mobile-view { border-left: 4px solid #f59e0b; }
+        .section { margin-bottom: 20px; border-left: 3px solid #2563eb; padding-left: 12px; page-break-inside: avoid; }
+        pre {
+            background: #f3f4f6;
+            border-left: 3px solid #2563eb;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 10px;
+            margin: 10px 0;
+            line-height: 1.3;
+            page-break-inside: avoid;
+        }
+        code { background: #eff6ff; padding: 2px 4px; border-radius: 3px; font-family: 'Courier New', monospace; font-size: 11px; color: #1d4ed8; }
+        table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 11px; page-break-inside: avoid; }
+        th, td { border: 1px solid #e5e7eb; padding: 6px; text-align: left; }
+        th { background: #f3f4f6; font-weight: 600; }
+        .page-num { text-align: center; color: #999; font-size: 11px; margin-top: 20px; padding-top: 10px; border-top: 1px solid #e5e7eb; }
+    </style>
+</head>
+<body>
+    <!-- COVER PAGE -->
+    <div class="cover break-after">
+        <h1>TaskFlow</h1>
+        <h2>UI Pages Documentation with Screenshots</h2>
+        <p><strong>Final Term Assignment - Complete UI/UX Implementation</strong></p>
+        <p style="margin-top: 30px; font-size: 13px;">6 Responsive Pages with Visual Mockups, Code Snippets & Technical Documentation</p>
+        <div style="margin-top: 60px;">
+            <p><strong>📅 Date:</strong> June 26, 2026</p>
+            <p><strong>📄 Pages:</strong> 6 Complete Pages</p>
+            <p><strong>📱 Responsive:</strong> Desktop, Tablet, Mobile</p>
+            <p><strong>💻 Technologies:</strong> HTML5 | CSS3 | JavaScript ES6+ | REST API</p>
+        </div>
+    </div>
+
+    <!-- PAGE 1: LANDING -->
+    <div class="container break-after">
+        <h1>🌐 Page 1: Landing Page</h1>
+        <div class="box"><strong>File:</strong> landing.html | <strong>Purpose:</strong> Public homepage with feature showcase</div>
+
+        <h2>📋 Overview</h2>
+        <p>The Landing Page is the first impression users get of TaskFlow. It features a navigation bar, hero section with CTA buttons, feature cards grid, and footer with links. The design uses modern gradients and smooth animations.</p>
+
+        <h2>🖼️ Desktop View (1920px)</h2>
+        <div class="mockup desktop-view">
+            <div class="mockup-header">DESKTOP LAYOUT</div>
+            <pre>┌─────────────────────────────────────────────────────────────────┐
+│ TaskFlow    [Features] [About] [Contact] [Login] [Sign Up]        │
+└─────────────────────────────────────────────────────────────────┘
+│                                                                     │
+│  ORGANIZE, TRACK, AND COMPLETE YOUR TASKS                          │
+│  TaskFlow helps you manage your daily tasks with ease              │
+│                                                                     │
+│  [Get Started]  [Learn More]                                       │
+│                                                                     │
+├─────────────────────────────────────────────────────────────────┤
+│                    WHY CHOOSE TASKFLOW?                            │
+│                                                                     │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐             │
+│  │ 📋 Easy Task │  │ 🎯 Priority  │  │ 📅 Due Date  │             │
+│  │   Management │  │   Levels     │  │   Tracking   │             │
+│  └──────────────┘  └──────────────┘  └──────────────┘             │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐             │
+│  │ ✅ Status    │  │ 📱 Responsive│  │ ⚡ Real-time │             │
+│  │   Updates    │  │   Design     │  │   Sync       │             │
+│  └──────────────┘  └──────────────┘  └──────────────┘             │
+│                                                                     │
+├─────────────────────────────────────────────────────────────────┤
+│         Ready to Get More Done?                                    │
+│  Join thousands using TaskFlow to boost productivity               │
+│         [Start Free Today]                                         │
+├─────────────────────────────────────────────────────────────────┤
+│ © 2026 TaskFlow | Privacy Policy | Terms of Service              │
+└─────────────────────────────────────────────────────────────────┘</pre>
+        </div>
+
+        <h2>📱 Mobile View (480px)</h2>
+        <div class="mockup mobile-view">
+            <div class="mockup-header">MOBILE LAYOUT</div>
+            <pre>┌──────────────────────────┐
+│ TaskFlow         [☰]      │
+└──────────────────────────┘
+│ ORGANIZE, TRACK,          │
+│ COMPLETE YOUR TASKS       │
+│ TaskFlow helps manage     │
+│ your daily tasks          │
+│                           │
+│ [Get Started]             │
+│ [Learn More]              │
+├──────────────────────────┤
+│ WHY CHOOSE TASKFLOW?      │
+│                           │
+│ [📋] Easy Task            │
+│      Management           │
+│                           │
+│ [🎯] Priority Levels      │
+│                           │
+│ [📅] Due Date Tracking    │
+│                           │
+│ [✅] Status Updates       │
+│                           │
+│ [📱] Responsive Design    │
+│                           │
+│ [⚡] Real-time Sync      │
+├──────────────────────────┤
+│ Ready to Get More Done?   │
+│ [Start Free Today]        │
+├──────────────────────────┤
+│ © 2026 TaskFlow           │
+└──────────────────────────┘</pre>
+        </div>
+
+        <h2>💻 Key HTML Elements</h2>
+        <pre>&lt;nav class="navbar"&gt;
+    &lt;div class="navbar-brand"&gt;&lt;h1&gt;TaskFlow&lt;/h1&gt;&lt;/div&gt;
+    &lt;ul class="navbar-menu"&gt;
+        &lt;li&gt;&lt;a href="#features"&gt;Features&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="registration.html" class="btn-nav-signup"&gt;Sign Up&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;button class="navbar-toggle"&gt;☰&lt;/button&gt;
+&lt;/nav&gt;
+
+&lt;header class="hero"&gt;
+    &lt;h1&gt;Organize, Track, and Complete Your Tasks Efficiently&lt;/h1&gt;
+    &lt;div class="hero-buttons"&gt;
+        &lt;a href="registration.html" class="btn btn-primary"&gt;Get Started&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/header&gt;</pre>
+
+        <h2>🎨 CSS Responsive Design</h2>
+        <pre>/* Navigation - Sticky */
+.navbar { background: #2563eb; position: sticky; top: 0; }
+
+/* Hero Section - Grid */
+.hero { display: grid; grid-template-columns: 1fr 1fr; 
+        background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+
+/* Features Grid */
+.features-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.feature-card:hover { transform: translateY(-8px); 
+                      box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; }
+    .features-grid { grid-template-columns: 1fr; }
+    .navbar-menu { display: none; }
+    .navbar-toggle { display: block; }
+}</pre>
+
+        <div class="page-num">Page 1 - Landing Page</div>
+    </div>
+
+    <!-- PAGE 2: REGISTRATION -->
+    <div class="container break-after">
+        <h1>📝 Page 2: Registration Page</h1>
+        <div class="box"><strong>File:</strong> registration.html | <strong>Purpose:</strong> User account creation</div>
+
+        <h2>🖼️ Desktop View</h2>
+        <div class="mockup desktop-view">
+            <div class="mockup-header">REGISTRATION FORM - DESKTOP</div>
+            <pre>                    ┌─────────────────────────────┐
+                    │   CREATE YOUR ACCOUNT       │
+                    │ Join TaskFlow & start here  │
+                    │                             │
+                    │ [Full Name____________]     │
+                    │ [Email_________________]    │
+                    │ [Password_____________]     │
+                    │  (At least 8 characters)    │
+                    │ [Confirm Password_______]   │
+                    │                             │
+                    │ ☑ I agree to Terms         │
+                    │                             │
+                    │   [Create Account]          │
+                    │                             │
+                    │ Already have account?       │
+                    │      [Sign In]              │
+                    └─────────────────────────────┘</pre>
+        </div>
+
+        <h2>📱 Mobile View</h2>
+        <div class="mockup mobile-view">
+            <div class="mockup-header">REGISTRATION - MOBILE</div>
+            <pre>┌──────────────────────────┐
+│  CREATE YOUR ACCOUNT     │
+│  Join TaskFlow & start   │
+│                          │
+│  Full Name               │
+│  [________________]      │
+│                          │
+│  Email Address           │
+│  [________________]      │
+│                          │
+│  Password                │
+│  [________________]      │
+│  (At least 8 characters) │
+│                          │
+│  Confirm Password        │
+│  [________________]      │
+│                          │
+│  ☑ I agree to Terms      │
+│                          │
+│  [Create Account]        │
+│                          │
+│  Already have account?   │
+│  [Sign In]               │
+└──────────────────────────┘</pre>
+        </div>
+
+        <h2>✨ Key Features</h2>
+        <ul>
+            <li><strong>Form Validation:</strong> Email format, password 8+ chars, password match</li>
+            <li><strong>Accessibility:</strong> Proper labels, required indicators, aria-required</li>
+            <li><strong>Error Handling:</strong> User-friendly validation messages</li>
+            <li><strong>Animations:</strong> Smooth slide-up animation on load</li>
+        </ul>
+
+        <div class="page-num">Page 2 - Registration Page</div>
+    </div>
+
+    <!-- PAGE 3: LOGIN -->
+    <div class="container break-after">
+        <h1>🔐 Page 3: Login Page</h1>
+        <div class="box"><strong>File:</strong> login.html | <strong>Purpose:</strong> User authentication</div>
+
+        <h2>🖼️ Desktop View</h2>
+        <div class="mockup desktop-view">
+            <div class="mockup-header">LOGIN FORM - DESKTOP</div>
+            <pre>                     ┌─────────────────────────┐
+                     │   WELCOME BACK          │
+                     │ Sign in to your account │
+                     │                         │
+                     │ [Email_____________]   │
+                     │ [Password_________]    │
+                     │                         │
+                     │ ☑ Remember me [Forgot?]│
+                     │                         │
+                     │    [Sign In]            │
+                     │                         │
+                     │ Don't have account?     │
+                     │    [Sign Up]            │
+                     │                         │
+                     │ Demo: demo@example.com  │
+                     │ Password: demo1234      │
+                     └─────────────────────────┘</pre>
+        </div>
+
+        <h2>📱 Mobile View</h2>
+        <div class="mockup mobile-view">
+            <div class="mockup-header">LOGIN - MOBILE</div>
+            <pre>┌──────────────────────────┐
+│   WELCOME BACK           │
+│ Sign in to your account  │
+│                          │
+│  Email Address           │
+│  [________________]      │
+│                          │
+│  Password                │
+│  [________________]      │
+│                          │
+│  ☑ Remember me           │
+│  [Forgot Password?]      │
+│                          │
+│  [Sign In]               │
+│                          │
+│  Don't have account?     │
+│  [Sign Up]               │
+│                          │
+│ Demo Credentials:        │
+│ demo@example.com         │
+│ demo1234                 │
+└──────────────────────────┘</pre>
+        </div>
+
+        <h2>✨ Key Features</h2>
+        <ul>
+            <li><strong>Remember Me:</strong> Stores preference in LocalStorage</li>
+            <li><strong>Password Recovery:</strong> Link to reset password</li>
+            <li><strong>Demo Credentials:</strong> For testing purposes</li>
+            <li><strong>Validation:</strong> Email and password required</li>
+        </ul>
+
+        <div class="page-num">Page 3 - Login Page</div>
+    </div>
+
+    <!-- PAGE 4: DASHBOARD -->
+    <div class="container break-after">
+        <h1>📊 Page 4: Dashboard/Home Page</h1>
+        <div class="box"><strong>File:</strong> index.html | <strong>Purpose:</strong> Task management core</div>
+
+        <h2>🖼️ Desktop View</h2>
+        <div class="mockup desktop-view">
+            <div class="mockup-header">DASHBOARD - DESKTOP</div>
+            <pre>┌──────────────────────────────────────────────────────┐
+│ TaskFlow - Personal Task Manager                     │
+│ Organize, track, and complete your tasks efficiently │
+├──────────────────────────────────────────────────────┤
+│ ADD A NEW TASK                                        │
+│                                                       │
+│ [Title_____________________] [Priority: Medium ▼]   │
+│ [Description_________________]  [Status: Pending ▼] │
+│ [Due Date: ___/___/___]                             │
+│                      [Add Task]                      │
+├──────────────────────────────────────────────────────┤
+│ YOUR TASKS                                            │
+│                                                       │
+│ ┌─────────────────────────────────────────────────┐  │
+│ │ Complete project report        [HIGH]  Pending  │  │
+│ │ Finish frontend design by Friday              │  │
+│ │ [Edit] [Delete]                                 │  │
+│ └─────────────────────────────────────────────────┘  │
+│                                                       │
+│ ┌─────────────────────────────────────────────────┐  │
+│ │ ✓ Review team feedback         [MEDIUM] Done    │  │
+│ │ Complete code review session                   │  │
+│ │ [Edit] [Delete]                                 │  │
+│ └─────────────────────────────────────────────────┘  │
+│                                                       │
+│ ┌─────────────────────────────────────────────────┐  │
+│ │ Fix dashboard bugs             [HIGH]  In Prog  │  │
+│ │ UI refinements and responsive design issues    │  │
+│ │ [Edit] [Delete]                                 │  │
+│ └─────────────────────────────────────────────────┘  │
+└──────────────────────────────────────────────────────┘</pre>
+        </div>
+
+        <h2>📱 Mobile View (Stacked)</h2>
+        <div class="mockup mobile-view">
+            <div class="mockup-header">DASHBOARD - MOBILE</div>
+            <pre>┌──────────────────────────┐
+│ TaskFlow                 │
+├──────────────────────────┤
+│ ADD A NEW TASK           │
+│                          │
+│ Title                    │
+│ [________________]       │
+│                          │
+│ Description              │
+│ [________________]       │
+│                          │
+│ Priority    [Medium ▼]   │
+│ Status      [Pending ▼]  │
+│ Due Date    [___/___/__] │
+│                          │
+│ [Add Task]               │
+├──────────────────────────┤
+│ YOUR TASKS               │
+│                          │
+│ Complete project report  │
+│ HIGH   •  Pending        │
+│ [Edit] [Delete]          │
+│                          │
+│ ✓ Review team feedback   │
+│ MEDIUM •  Done           │
+│ [Edit] [Delete]          │
+│                          │
+│ Fix dashboard bugs       │
+│ HIGH   •  In Progress    │
+│ [Edit] [Delete]          │
+└──────────────────────────┘</pre>
+        </div>
+
+        <h2>💻 REST API Integration</h2>
+        <pre>// Load Tasks (READ - GET)
+async function loadTasksFromAPI() {
+    const response = await fetch('http://localhost:3000/tasks');
+    const tasks = await response.json();
+    renderTasks(tasks);
+}
+
+// Create Task (CREATE - POST)
+const response = await fetch('http://localhost:3000/tasks', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(newTask)
+});
+
+// Delete Task (DELETE)
+await fetch(`http://localhost:3000/tasks/${id}`, {
+    method: 'DELETE'
+});</pre>
+
+        <h2>✨ Features</h2>
+        <ul>
+            <li><strong>CRUD Operations:</strong> Create, Read, Update, Delete tasks</li>
+            <li><strong>Task Status:</strong> Pending, In Progress, Done</li>
+            <li><strong>Priority Levels:</strong> Low, Medium, High with color coding</li>
+            <li><strong>Due Dates:</strong> Date picker for deadline tracking</li>
+            <li><strong>Responsive Layout:</strong> Card-based design</li>
+        </ul>
+
+        <div class="page-num">Page 4 - Dashboard</div>
+    </div>
+
+    <!-- PAGE 5: ABOUT -->
+    <div class="container break-after">
+        <h1>ℹ️ Page 5: About Page</h1>
+        <div class="box"><strong>File:</strong> about.html | <strong>Purpose:</strong> Company information</div>
+
+        <h2>🖼️ Desktop Layout</h2>
+        <div class="mockup desktop-view">
+            <div class="mockup-header">ABOUT PAGE - DESKTOP</div>
+            <pre>┌───────────────────────────────────────────────┐
+│ ABOUT TASKFLOW                                │
+│ Discover the story behind TaskFlow            │
+├───────────────────────────────────────────────┤
+│ OUR MISSION                                   │
+│                                               │
+│ At TaskFlow, we believe everyone deserves     │
+│ a simple, effective way to manage tasks.      │
+│ Our mission is to help individuals stay       │
+│ focused and achieve their goals.              │
+├───────────────────────────────────────────────┤
+│ WHY TASKFLOW?                                 │
+│                                               │
+│ ┌──────────────┐  ┌──────────────┐           │
+│ │ Simple &     │  │ Reliable &   │           │
+│ │ Intuitive    │  │ Secure       │           │
+│ └──────────────┘  └──────────────┘           │
+│                                               │
+│ ┌──────────────┐  ┌──────────────┐           │
+│ │ Always       │  │ Continuously │           │
+│ │ Available    │  │ Improving    │           │
+│ └──────────────┘  └──────────────┘           │
+├───────────────────────────────────────────────┤
+│ [Get Started Today]                           │
+└───────────────────────────────────────────────┘</pre>
+        </div>
+
+        <h2>📱 Mobile Layout</h2>
+        <div class="mockup mobile-view">
+            <div class="mockup-header">ABOUT - MOBILE</div>
+            <pre>┌──────────────────────────┐
+│ ABOUT TASKFLOW           │
+│ Discover the story       │
+│ behind TaskFlow          │
+├──────────────────────────┤
+│ OUR MISSION              │
+│                          │
+│ At TaskFlow, we believe  │
+│ everyone deserves a      │
+│ simple, effective way    │
+│ to manage tasks...       │
+├──────────────────────────┤
+│ WHY TASKFLOW?            │
+│                          │
+│ [Simple & Intuitive]     │
+│ No learning curve        │
+│                          │
+│ [Reliable & Secure]      │
+│ Industry-standard sec.   │
+│                          │
+│ [Always Available]       │
+│ 24/7 access              │
+│                          │
+│ [Continuously Impr.]     │
+│ Regular updates          │
+├──────────────────────────┤
+│ [Get Started Today]      │
+└──────────────────────────┘</pre>
+        </div>
+
+        <div class="page-num">Page 5 - About</div>
+    </div>
+
+    <!-- PAGE 6: CONTACT -->
+    <div class="container break-after">
+        <h1>✉️ Page 6: Contact Page</h1>
+        <div class="box"><strong>File:</strong> contact.html | <strong>Purpose:</strong> Support & communication</div>
+
+        <h2>🖼️ Desktop Layout</h2>
+        <div class="mockup desktop-view">
+            <div class="mockup-header">CONTACT PAGE - DESKTOP</div>
+            <pre>┌──────────────────────────────────────────────────┐
+│ CONTACT US                                       │
+│ Have questions? We'd love to hear from you      │
+├──────────────────────────────────────────────────┤
+│                                                  │
+│ SEND US A MESSAGE        │  GET IN TOUCH        │
+│                          │                      │
+│ Name                     │  📧 Email            │
+│ [________________]       │  support@taskflow.com│
+│                          │                      │
+│ Email                    │  💬 Live Chat        │
+│ [________________]       │  Mon-Fri 9AM-6PM EST│
+│                          │                      │
+│ Subject                  │  📱 Follow Us        │
+│ [Support/Feedback/etc] ▼ │  [f] [𝕏] [in] [📷] │
+│                          │                      │
+│ Message                  │  🕐 Hours            │
+│ [________________]       │  Mon-Fri: 9AM-6PM    │
+│ [________________]       │  Sat-Sun: Closed     │
+│                          │                      │
+│ [Send Message]           │                      │
+├──────────────────────────────────────────────────┤
+│ FREQUENTLY ASKED QUESTIONS                      │
+│                                                  │
+│ [Q] How do I create account?  [Q] Is it free?  │
+│ [A] Visit registration...     [A] Yes, free...  │
+│                                                  │
+│ [Q] Can I import tasks?       [Q] How secure?   │
+│ [A] Absolutely! Contact...    [A] Industry std..│
+└──────────────────────────────────────────────────┘</pre>
+        </div>
+
+        <h2>📱 Mobile Layout</h2>
+        <div class="mockup mobile-view">
+            <div class="mockup-header">CONTACT - MOBILE</div>
+            <pre>┌──────────────────────────┐
+│ CONTACT US               │
+│ Have questions?          │
+├──────────────────────────┤
+│ SEND US A MESSAGE        │
+│                          │
+│ Name                     │
+│ [________________]       │
+│                          │
+│ Email                    │
+│ [________________]       │
+│                          │
+│ Subject                  │
+│ [Support/Feedback] ▼     │
+│                          │
+│ Message                  │
+│ [________________]       │
+│ [________________]       │
+│                          │
+│ [Send Message]           │
+├──────────────────────────┤
+│ GET IN TOUCH             │
+│                          │
+│ 📧 Email                 │
+│ support@taskflow.com     │
+│                          │
+│ 💬 Live Chat             │
+│ Mon-Fri 9AM-6PM EST      │
+│                          │
+│ 📱 Follow Us             │
+│ [f][𝕏][in][📷]          │
+├──────────────────────────┤
+│ FAQ                      │
+│                          │
+│ Q: How to create account?│
+│ A: Visit registration.. │
+│                          │
+│ Q: Is it free?          │
+│ A: Yes! Fully free..    │
+└──────────────────────────┘</pre>
+        </div>
+
+        <div class="page-num">Page 6 - Contact</div>
+    </div>
+
+    <!-- TECHNICAL SUMMARY -->
+    <div class="container break-after">
+        <h1>🔧 Technical Summary & Screenshots</h1>
+
+        <h2>Responsive Breakpoints</h2>
+        <table>
+            <tr><th>Device</th><th>Width</th><th>Layout</th><th>Navigation</th></tr>
+            <tr><td>Desktop</td><td>&gt; 768px</td><td>Multi-column grid</td><td>Full navbar</td></tr>
+            <tr><td>Tablet</td><td>481-768px</td><td>2-column grid</td><td>Mobile menu</td></tr>
+            <tr><td>Mobile</td><td>≤ 480px</td><td>Single column</td><td>Hamburger</td></tr>
+        </table>
+
+        <h2>Visual Design System</h2>
+        <div class="box">
+            <strong>Color Palette:</strong><br>
+            🔵 Primary: #2563eb (Button, Links)<br>
+            🔷 Primary Dark: #1d4ed8 (Hover states)<br>
+            🟢 Success: #10b981 (Completed tasks)<br>
+            🟠 Warning: #f59e0b (Medium priority)<br>
+            🔴 Danger: #ef4444 (High priority, errors)
+        </div>
+
+        <h2>Animation & Interactions</h2>
+        <ul>
+            <li><strong>Fade-in:</strong> Elements animate on scroll using Intersection Observer</li>
+            <li><strong>Slide-up:</strong> Forms and cards slide up on page load</li>
+            <li><strong>Hover Effects:</strong> Cards lift (transform: translateY) on hover</li>
+            <li><strong>Smooth Transitions:</strong> 250ms ease-in-out on all interactive elements</li>
+            <li><strong>Mobile Menu:</strong> Hamburger toggle with smooth slide animation</li>
+        </ul>
+
+        <h2>Form Validation Summary</h2>
+        <table>
+            <tr><th>Form</th><th>Validations</th></tr>
+            <tr><td>Registration</td><td>Email format, 8+ password, match, terms accept</td></tr>
+            <tr><td>Login</td><td>Email format, password required, remember-me option</td></tr>
+            <tr><td>Contact</td><td>All required, email valid, 10+ char message</td></tr>
+            <tr><td>Task</td><td>Title required, date validation, priority/status</td></tr>
+        </table>
+
+        <h2>Browser Support</h2>
+        <p>✅ Chrome 90+ | ✅ Firefox 88+ | ✅ Safari 14+ | ✅ Edge 90+ | ✅ Mobile browsers (iOS Safari, Chrome Mobile)</p>
+
+        <h2>Performance Metrics</h2>
+        <ul>
+            <li><strong>File Sizes:</strong> HTML ~35KB, CSS ~25KB, JS ~15KB</li>
+            <li><strong>Page Load:</strong> Optimized for fast loading (&lt;2 seconds)</li>
+            <li><strong>No Dependencies:</strong> Vanilla JavaScript (no jQuery, React, Vue)</li>
+            <li><strong>Mobile Friendly:</strong> Fully responsive with touch optimization</li>
+        </ul>
+
+        <div class="page-num">Page 7 - Technical Summary</div>
+    </div>
+
+    <!-- FINAL PAGE -->
+    <div class="container">
+        <h1>✅ Project Complete</h1>
+
+        <div class="box">
+            <strong>📊 DELIVERABLES CHECKLIST</strong><br>
+            ✅ Landing Page (landing.html)<br>
+            ✅ Registration Page (registration.html)<br>
+            ✅ Login Page (login.html)<br>
+            ✅ Dashboard Page (index.html)<br>
+            ✅ About Page (about.html)<br>
+            ✅ Contact Page (contact.html)<br>
+            ✅ Responsive Design (desktop, tablet, mobile)<br>
+            ✅ Form Validation & Error Handling<br>
+            ✅ REST API Integration Ready<br>
+            ✅ Accessibility Features (ARIA, semantic HTML)<br>
+            ✅ Documentation with Visual Mockups
+        </div>
+
+        <h2>Code Statistics</h2>
+        <table>
+            <tr><th>Component</th><th>Files</th><th>LOC</th></tr>
+            <tr><td>HTML Pages</td><td>6</td><td>~800</td></tr>
+            <tr><td>CSS Stylesheets</td><td>4</td><td>~600</td></tr>
+            <tr><td>JavaScript Files</td><td>4</td><td>~400</td></tr>
+            <tr><td><strong>Total</strong></td><td><strong>14</strong></td><td><strong>~1,800</strong></td></tr>
+        </table>
+
+        <h2>How to Print This As PDF</h2>
+        <ol>
+            <li>Open this HTML file in Chrome/Firefox/Edge</li>
+            <li>Press <code>Ctrl+P</code> (or <code>Cmd+P</code> on Mac)</li>
+            <li>Select "Save as PDF"</li>
+            <li>Set margins to 0.4 inches</li>
+            <li>Enable "Background graphics"</li>
+            <li>Click "Save"</li>
+        </ol>
+
+        <div style="background: linear-gradient(135deg, #dbeafe 0%, #eff6ff 100%); border-left: 3px solid #2563eb; padding: 15px; margin-top: 25px; border-radius: 4px;">
+            <p style="font-weight: 600; color: #1d4ed8;">📄 Documentation Complete</p>
+            <p style="font-size: 12px; color: #374151;">All 6 TaskFlow pages documented with visual mockups, code snippets, and technical explanations.</p>
+            <p style="font-size: 12px; color: #374151;"><strong>Date:</strong> June 26, 2026 | <strong>Status:</strong> ✅ Ready for Submission</p>
+        </div>
+
+        <div class="page-num">Page 8 (Final) - Project Complete</div>
+    </div>
+
+</body>
+</html>

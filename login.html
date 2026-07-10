@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — KOMPAST</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-body">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <a href="landing.html" class="brand-logo-link">
+                    <img src="assets/compas-logo.svg" alt="KOMPAST logo" class="brand-logo auth-logo">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Form Section -->
+    <main class="auth-container">
+        <div class="auth-card">
+            <h1>Welcome Back</h1>
+            <p class="auth-subtitle">Sign in to access your tasks and manage your productivity.</p>
+
+            <form id="login-form" class="auth-form">
+                <fieldset>
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Email Address <span aria-label="required">*</span></label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="your@email.com"
+                            required
+                            aria-required="true"
+                        >
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="password">Password <span aria-label="required">*</span></label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            placeholder="Enter your password"
+                            required
+                            aria-required="true"
+                        >
+                    </div>
+
+                    <!-- Remember Me & Forgot Password -->
+                    <div class="form-group form-row">
+                        <label for="remember" class="checkbox-label">
+                            <input type="checkbox" id="remember" name="remember">
+                            Remember me
+                        </label>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+                </fieldset>
+            </form>
+
+            <!-- Sign Up Link -->
+            <div class="auth-footer">
+                <p>Don't have an account? <a href="registration.html">Sign Up</a></p>
+            </div>
+
+            <!-- Demo Login -->
+            <div class="demo-section">
+                <hr>
+                <p class="demo-label">Demo Credentials:</p>
+                <small>Email: demo@example.com | Password: demo1234</small>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
